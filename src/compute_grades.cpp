@@ -15,6 +15,34 @@ void Student::compute_grade() {
     compute_hw_avg();
     compute_quiz_avg();
     compute_course_score();
+
+    if (course_score >= 97) {
+        course_grade = "A+";
+    } else if (course_score >= 93) {
+        course_grade = "A";
+    } else if (course_score >= 90) {
+        course_grade = "A-";
+    } else if (course_score >= 87) {
+        course_grade = "B+";
+    } else if (course_score >= 83) {
+        course_grade = "B";
+    } else if (course_score >= 80) {
+        course_grade = "B-";
+    } else if (course_score >= 77) {
+        course_grade = "C+";
+    } else if (course_score >= 73) {
+        course_grade = "C";
+    }  else if (course_score >= 70) {
+        course_grade = "C-";
+    } else if (course_score >= 67) {
+        course_grade = "D+";
+    } else if (course_score >= 63) {
+        course_grade = "D";
+    }else if (course_score >= 60) {
+        course_grade = "D-";
+    } else { 
+        course_grade = "F";
+    }
 }
 
 void Student::compute_quiz_avg() {
