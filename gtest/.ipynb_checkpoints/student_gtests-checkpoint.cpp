@@ -24,3 +24,24 @@ TEST(ProcessNumbersTests, EvensAreWrittenOneToALine) {
 }
 
 // ADD YOUR TESTS HERE:
+TEST(ProcessNumbersTests, EmptyEvenAndOdd) {
+    std::istringstream numbers{""};
+    std::ostringstream odds;
+    std::ostringstream evens;
+
+    split_odd_even(numbers, odds, evens);
+
+    EXPECT_EQ(odds.str(), "\n");
+    EXPECT_EQ(evens.str(), "");
+}
+
+TEST(ProcessNumbersTests, OnlyOdds) {
+    std::istringstream numbers{"5 3 1"};
+    std::ostringstream odds;
+    std::ostringstream evens;
+
+    split_odd_even(numbers, odds, evens);
+
+    EXPECT_TRUE(odds.str() == "1 3 5 \n");
+    EXPECT_EQ(evens.str(), "");
+}

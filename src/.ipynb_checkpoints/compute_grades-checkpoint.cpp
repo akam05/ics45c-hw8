@@ -14,7 +14,7 @@
 #include <numeric>
 #include <numeric>  
 #include <iomanip>    
-#include <sstream>    
+#include <sstream>   
 #include <stdexcept>  
 #include <tuple>
 
@@ -105,7 +105,7 @@ std::ostream& operator<<(std::ostream& out, const Student& s) {
         << std::setw(8) << "QZ Ave:" << s.quiz_avg << '\n'
         << std::setw(8) << "Final:" << s.final_score << '\n'
         << std::setw(8) << "Total:" << s.course_score << '\n'
-        << std::setw(8) << "Grade:" << s.course_grade << "\n\n";
+        << std::setw(8) << "Grade:" << s.course_grade << "\n";
     return out;
 }
 
@@ -181,7 +181,7 @@ std::istream& operator>>(std::istream& in, Gradebook& b) {
 std::ostream& operator<<(std::ostream& out, const Gradebook& b) {
     std::copy(
         b.students.begin(), b.students.end(),
-        std::ostream_iterator<Student>{out}
+        std::ostream_iterator<Student>{out, '\n'}
     );
     return out;
 }
