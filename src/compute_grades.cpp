@@ -11,6 +11,12 @@
 #include <iosfwd>
 #include <string>
 #include <vector>
+#include <numeric>
+#include <numeric>  
+#include <iomanip>    
+#include <sstream>   
+#include <stdexcept>  
+#include <tuple>
 
 void Student::validate() const {
     auto check_score = [](double score) {
