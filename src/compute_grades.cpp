@@ -181,7 +181,7 @@ std::istream& operator>>(std::istream& in, Gradebook& b) {
 std::ostream& operator<<(std::ostream& out, const Gradebook& b) {
     std::copy(
         b.students.begin(), b.students.end(),
-        std::ostream_iterator<Student>{out, '\n'}
+        std::ostream_iterator<Student>{out, "\n"}
     );
     return out;
 }
