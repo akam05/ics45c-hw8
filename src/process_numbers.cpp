@@ -1,4 +1,6 @@
+#include "process_numbers.cpp"
 #include <istream>
+#include <ostream>
 #include <iterator>
 #include <vector>
 
